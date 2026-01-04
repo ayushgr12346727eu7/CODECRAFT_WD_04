@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ayush Remje | Web Developer</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- add to <head> -->
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      /* preload animation */
+      .hero-text h1 span {
+        display: inline-block;
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      .hero-text p {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      .hero-img img {
+        opacity: 0;
+        transform: scale(0.9);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ---------- NAV ---------- -->
+    <nav class="navbar">
+      <div class="container nav-wrapper">
+        <a href="#" class="logo">AR</a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="themeToggle" aria-label="toggle theme">🌙</button>
+      </div>
+    </nav>
+
+    <!-- ---------- HERO ---------- -->
+    <section id="home" class="hero">
+      <div class="container hero-wrapper">
+        <div class="hero-text">
+          <h1>Hi, I'm Ayush Remje</span></h1>
+          <p class="tagline">
+            Front-End Developer • JavaScript Lover • 8.2 SGPA CSE Graduate
+          </p>
+          <p class="summary">
+            I craft responsive websites and interactive apps with vanilla HTML,
+            CSS & JavaScript. My latest project: a fully-functional
+            <strong>Spotify Clone</strong> with play controls, playlist, and
+            dark mode.
+          </p>
+          <a href="#projects" class="btn">See My Work</a>
+        </div>
+        <div class="">
+          <img src="img.jpeg" alt="Your Name" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- ABOUT ---------- -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-grid">
+          <div>
+            <h3>Background</h3>
+            <p>
+              Fresh Computer-Engineering graduate (8.2 SGPA) passionate about
+              web technologies. Self-driven coder who loves turning ideas into
+              pixel-perfect, accessible interfaces.
+            </p>
+          </div>
+          <div>
+            <h3>Education</h3>
+            <p>B.E. Computer Engineering – 8.2 SGPA (avg)</p>
+          </div>
+          <div>
+            <h3>Experience</h3>
+            <p>
+              No formal experience yet — but plenty of hands-on projects and
+              continuous learning.
+            </p>
+          </div>
+          <div>
+            <h3>Skills</h3>
+            <div class="skills">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+              <span>Git & GitHub</span>
+              ><span>Responsive Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- PROJECTS ---------- -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <img
+              src="https://source.unsplash.com/600x400/?music,gradient"
+              alt="Spotify Clone"
+            />
+            <div class="content">
+              <h3>Spotify Clone</h3>
+              <p>
+                A pixel-perfect music-player UI with play/pause, progress bar,
+                playlist switcher, and dark mode — built entirely with
+                <strong>vanilla HTML, CSS & JavaScript</strong>.
+              </p>
+              <div class="links">
+                <a
+                  href="https://your-demo-link.netlify.app"
+                  target="_blank"
+                  class="btn-outline"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/yourname/spotify-clone"
+                  target="_blank"
+                  class="btn-outline"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- CONTACT ---------- -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Let's Connect</h2>
+        <p>ayushremje7@gmail.com</p>
+        <div class="social">
+          <a href="https://linkedin.com/in/yourname" target="_blank"
+            >LinkedIn</a
+          >
+          <a href="https://github.com/yourname" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
